@@ -20,8 +20,8 @@ robots.txt, sitemap.xml
 | Was | Wo |
 | --- | --- |
 | Kontakt-E-Mail | `assets/main.js` → `emailUser` / `emailHost` (Standard: `verkauf@joining.de`) |
-| Formular-Dienst (optional) | `assets/main.js` → `formEndpoint`, z. B. eine Formspree-URL. Leer = Formular öffnet das E-Mail-Programm |
-| Preisangabe | `index.html` und `en/index.html`, Block `price-box` (Kommentar `PREIS`) |
+| Formular-Dienst | `assets/main.js` → `formEndpoint`: Formspree-URL eintragen (formspree.io → New Form → URL wie `https://formspree.io/f/xxxxxxx`). Leer = Formular öffnet das E-Mail-Programm |
+| Preisangabe | Aktuell Sofortkauf 4.900 €, Vorschläge ab 2.500 €. `index.html` und `en/index.html`: Block `price-box`, FAQ, JSON-LD `price` und Formularfeld `min` |
 | Marktplatz-Links | Abschnitt `MARKTPLÄTZE` in beiden Seiten. Erst stehen lassen, wenn die Domain bei Sedo/Afternic gelistet ist, sonst entfernen |
 | Impressum / Datenschutz | Gelb markierte Platzhalter in `impressum.html` und `datenschutz.html` |
 
@@ -38,8 +38,10 @@ python3 -m http.server 8000
 
 Jeder statische Hoster funktioniert. Kostenlos und mit privatem Repo:
 
-- **Cloudflare Pages** oder **Netlify**: Repo verbinden, Build-Befehl leer lassen, Ausgabeordner `/`.
-  Danach Custom Domain `joining.de` hinzufügen und die DNS-Einträge beim Registrar wie angezeigt setzen.
+- **Netlify** (empfohlen, kostenlos): „Add new site → Import from GitHub“, Repo wählen, Build-Befehl leer lassen, Publish-Ordner `/`.
+  Dann unter „Domain management“ `joining.de` hinzufügen. Bei IONOS (Domain → DNS) den A-Eintrag für `@` auf die von Netlify angezeigte IP setzen
+  und für `www` einen CNAME auf `<seitenname>.netlify.app`. HTTPS stellt Netlify automatisch aus.
+- **Cloudflare Pages** geht auch, verlangt für die Hauptdomain aber den Umzug der Nameserver zu Cloudflare.
 - **GitHub Pages** geht bei privaten Repos nur mit kostenpflichtigem GitHub-Plan.
 
 Wichtig: Die Domain muss bis zum Verkauf beim aktuellen Registrar bleiben. Nur die DNS-Einträge zeigen auf den Hoster.

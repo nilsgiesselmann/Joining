@@ -40,6 +40,7 @@
       "offers": {
         "@type": "Offer",
         "availability": "https://schema.org/InStock",
+        "price": "4900",
         "priceCurrency": "EUR",
         "url": "https://joining.de/en/#offer"
       }
@@ -77,9 +78,9 @@
 
         <!-- PRICE: keep in sync with the German page -->
         <div class="price-box">
-          <span class="label">Price</span>
-          <span class="price">On request</span>
-          <span class="note">Serious offers are welcome.</span>
+          <span class="label">Buy now</span>
+          <span class="price">€4,900</span>
+          <span class="note">or make an offer from €2,500</span>
         </div>
 
         <div class="cta-row">
@@ -248,7 +249,7 @@
         <div class="faq">
           <details>
             <summary>Is the price negotiable?</summary>
-            <p>Yes. Enter your offer in the form and, if you like, a few words on your plans for the domain. Every serious offer gets an answer.</p>
+            <p>Yes. You can buy the domain right away for €4,900, or send an offer from €2,500 using the form, ideally with a few words on your plans. Every serious offer gets an answer.</p>
           </details>
           <details>
             <summary>How is payment secured?</summary>
@@ -281,7 +282,7 @@
           </div>
           <p>Helpful for a quick reply:</p>
           <ul>
-            <li>Your offer in euros</li>
+            <li>Your offer in euros (buy now €4,900, offers from €2,500)</li>
             <li>A few words on how you plan to use the domain</li>
             <li>Whether you are buying as a company or privately</li>
           </ul>
@@ -305,9 +306,9 @@
               <input id="f-company" name="company" type="text" autocomplete="organization">
             </div>
             <div class="field">
-              <label for="f-offer">Your offer</label>
+              <label for="f-offer">Your offer <span class="hint">(from €2,500)</span></label>
               <div class="input-euro">
-                <input id="f-offer" name="offer" type="number" inputmode="numeric" min="1" step="1" required>
+                <input id="f-offer" name="offer" type="number" inputmode="numeric" min="2500" step="1" value="4900" required>
               </div>
             </div>
           </div>

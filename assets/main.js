@@ -8,8 +8,9 @@
   var CONFIG = {
     // Kontaktadresse, in zwei Teilen, damit einfache Spam-Bots sie nicht
     // direkt aus dem Quelltext lesen. Beispiel: user "verkauf", host "joining.de".
-    emailUser: "verkauf",
-    emailHost: "joining.de",
+    // Tipp: eine Weiterleitung wie verkauf@joining.de hält die private Adresse aus dem Netz.
+    emailUser: "nils.giesselmann",
+    emailHost: "gmail.com",
 
     // Optional: Endpunkt eines Formular-Dienstes (z. B. Formspree:
     // "https://formspree.io/f/abcdwxyz"). Leer lassen = Formular öffnet

@@ -40,6 +40,7 @@
       "offers": {
         "@type": "Offer",
         "availability": "https://schema.org/InStock",
+        "price": "4900",
         "priceCurrency": "EUR",
         "url": "https://joining.de/#angebot"
       }
@@ -75,11 +76,11 @@
         <h1>joining<span class="tld">.de</span></h1>
         <p class="lead">Ein kurzer, positiver Markenname für alles, was Menschen zusammenbringt: neue Mitarbeitende, Mitglieder, Teilnehmende und Partner.</p>
 
-        <!-- PREIS: Text unten anpassen, z. B. "Festpreis 4.900 €" oder "Mindestgebot 2.500 €" -->
+        <!-- PREIS: Sofortkaufpreis und Mindestgebot hier und in en/index.html anpassen; Mindestgebot auch im Formular (min). -->
         <div class="price-box">
-          <span class="label">Preis</span>
-          <span class="price">Auf Anfrage</span>
-          <span class="note">Seriöse Angebote sind willkommen.</span>
+          <span class="label">Sofortkauf</span>
+          <span class="price">4.900 €</span>
+          <span class="note">oder Preisvorschlag ab 2.500 €</span>
         </div>
 
         <div class="cta-row">
@@ -248,7 +249,7 @@
         <div class="faq">
           <details>
             <summary>Ist der Preis verhandelbar?</summary>
-            <p>Ja. Nennen Sie im Formular Ihr Angebot und gern kurz, was Sie mit der Domain vorhaben. Jedes ernst gemeinte Angebot wird beantwortet.</p>
+            <p>Ja. Für 4.900 € können Sie die Domain sofort kaufen. Alternativ nennen Sie im Formular Ihren Preisvorschlag ab 2.500 € und gern kurz, was Sie mit der Domain vorhaben. Jedes ernst gemeinte Angebot wird beantwortet.</p>
           </details>
           <details>
             <summary>Wie wird die Zahlung abgesichert?</summary>
@@ -281,7 +282,7 @@
           </div>
           <p>Hilfreich für eine schnelle Antwort:</p>
           <ul>
-            <li>Ihr Angebot in Euro</li>
+            <li>Ihr Angebot in Euro (Sofortkauf 4.900 €, Vorschläge ab 2.500 €)</li>
             <li>Kurz, wofür Sie die Domain nutzen möchten</li>
             <li>Ob Sie als Unternehmen oder privat kaufen</li>
           </ul>
@@ -305,9 +306,9 @@
               <input id="f-company" name="company" type="text" autocomplete="organization">
             </div>
             <div class="field">
-              <label for="f-offer">Ihr Angebot</label>
+              <label for="f-offer">Ihr Angebot <span class="hint">(ab 2.500 €)</span></label>
               <div class="input-euro">
-                <input id="f-offer" name="offer" type="number" inputmode="numeric" min="1" step="1" required>
+                <input id="f-offer" name="offer" type="number" inputmode="numeric" min="2500" step="1" value="4900" required>
               </div>
             </div>
           </div>
