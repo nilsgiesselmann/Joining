@@ -36,15 +36,20 @@ python3 -m http.server 8000
 
 ## Hosting
 
-Jeder statische Hoster funktioniert. Kostenlos und mit privatem Repo:
+Die Seite läuft über **GitHub Pages** (Repo öffentlich, Branch `main`, Ordner `/`). Die Datei `CNAME` legt die Domain fest.
 
-- **Netlify** (empfohlen, kostenlos): „Add new site → Import from GitHub“, Repo wählen, Build-Befehl leer lassen, Publish-Ordner `/`.
-  Dann unter „Domain management“ `joining.de` hinzufügen. Bei IONOS (Domain → DNS) den A-Eintrag für `@` auf die von Netlify angezeigte IP setzen
-  und für `www` einen CNAME auf `<seitenname>.netlify.app`. HTTPS stellt Netlify automatisch aus.
-- **Cloudflare Pages** geht auch, verlangt für die Hauptdomain aber den Umzug der Nameserver zu Cloudflare.
-- **GitHub Pages** geht bei privaten Repos nur mit kostenpflichtigem GitHub-Plan.
+DNS bei IONOS (Domain → DNS), alte A-/AAAA-Einträge für `@` und `www` vorher löschen:
 
-Wichtig: Die Domain muss bis zum Verkauf beim aktuellen Registrar bleiben. Nur die DNS-Einträge zeigen auf den Hoster.
+| Typ | Host | Wert |
+| --- | --- | --- |
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | nilsgiesselmann.github.io |
+
+Danach in GitHub unter Settings → Pages „Enforce HTTPS“ aktivieren, sobald das Zertifikat ausgestellt ist.
+Die Domain bleibt bis zum Verkauf bei IONOS registriert.
 
 ## Verkaufskanäle
 
