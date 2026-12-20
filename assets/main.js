@@ -9,13 +9,13 @@
     // Kontaktadresse, in zwei Teilen, damit einfache Spam-Bots sie nicht
     // direkt aus dem Quelltext lesen. Beispiel: user "verkauf", host "joining.de".
     // Tipp: eine Weiterleitung wie verkauf@joining.de hält die private Adresse aus dem Netz.
-    emailUser: "nils.giesselmann",
-    emailHost: "gmail.com",
+    emailUser: "verkauf",
+    emailHost: "joining.de",
 
     // Optional: Endpunkt eines Formular-Dienstes (z. B. Formspree:
     // "https://formspree.io/f/abcdwxyz"). Leer lassen = Formular öffnet
     // stattdessen das E-Mail-Programm mit vorausgefüllter Nachricht.
-    formEndpoint: ""
+    formEndpoint: "https://formspree.io/f/maejpqdy"
   };
   // ---------------------------------------------------------------------
 
