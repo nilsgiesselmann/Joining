@@ -21,7 +21,7 @@ robots.txt, sitemap.xml
 | --- | --- |
 | Kontakt-E-Mail | `assets/main.js` → `emailUser` / `emailHost` (Standard: `verkauf@joining.de`) |
 | Formular-Dienst | `assets/main.js` → `formEndpoint`: Formspree-URL eintragen (formspree.io → New Form → URL wie `https://formspree.io/f/xxxxxxx`). Leer = Formular öffnet das E-Mail-Programm |
-| Preisangabe | Aktuell Sofortkauf 4.900 €, Vorschläge ab 2.500 €. `index.html` und `en/index.html`: Block `price-box`, FAQ, JSON-LD `price` und Formularfeld `min` |
+| Preisangabe | Aktuell 2.500 €, Vorschläge ab 2.000 € (wie bei Sedo). `index.html` und `en/index.html`: Block `price-box`, FAQ, JSON-LD `price` und Formularfeld `min` |
 | Marktplatz-Links | Abschnitt `MARKTPLÄTZE` in beiden Seiten. Erst stehen lassen, wenn die Domain bei Sedo/Afternic gelistet ist, sonst entfernen |
 | Impressum / Datenschutz | Gelb markierte Platzhalter in `impressum.html` und `datenschutz.html` |
 
